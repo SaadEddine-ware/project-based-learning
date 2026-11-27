@@ -1,10 +1,53 @@
+<p align="center">
+  <img src="./assets/project-based-learning-banner.svg" alt="Project Based Learning: curated build-from-scratch tutorials grouped by programming language" width="100%">
+</p>
+
+<p align="center">
+  <strong>A curated index of programming tutorials where you learn by building an application from scratch.</strong>
+</p>
+
+<p align="center">
+  <a href="https://badges.gitter.im/practical-tutorials/community.svg"><img alt="Gitter community" src="https://badges.gitter.im/practical-tutorials/community.svg"></a>
+  <a href="https://github.com/practical-tutorials/project-based-learning/actions/workflows/link-rot.yml"><img alt="Upstream link rot sweep" src="https://github.com/practical-tutorials/project-based-learning/actions/workflows/link-rot.yml/badge.svg"></a>
+  <a href="LICENSE.md"><img alt="License MIT" src="https://img.shields.io/badge/license-MIT-00ffcc?style=for-the-badge&labelColor=0d1117"></a>
+  <a href="https://github.com/practical-tutorials/project-based-learning"><img alt="Upstream repository" src="https://img.shields.io/badge/upstream-practical--tutorials-febc2e?style=for-the-badge&labelColor=0d1117"></a>
+</p>
+
+<p align="center">
+  <a href="#table-of-contents">Browse by language</a> •
+  <a href="CONTRIBUTING.md">Contributing</a> •
+  <a href="LICENSE.md">License</a>
+</p>
+
+---
+
 # Project Based Learning
 
-[![Gitter](https://badges.gitter.im/practical-tutorials/community.svg)](https://gitter.im/practical-tutorials/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge) [![Link rot sweep](https://github.com/practical-tutorials/project-based-learning/actions/workflows/link-rot.yml/badge.svg)](https://github.com/practical-tutorials/project-based-learning/actions/workflows/link-rot.yml)
+A list of programming tutorials in which aspiring software developers learn how to build an application from scratch. Tutorials are grouped by primary programming language, may combine several technologies, and are meant to be read and built, not skimmed.
 
-A list of programming tutorials in which aspiring software developers learn how to build an application from scratch. These tutorials are divided into different primary programming languages. Tutorials may involve multiple technologies and languages.
+This repository is a fork of [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning). The curated language index below belongs to the upstream project; this fork keeps that attribution intact while adding a refreshed README presentation.
 
-To get started, simply fork this repo. Please refer to [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
+<p align="center">
+  <img src="./assets/project-based-learning-demo.svg" alt="Demo: lint the README-as-data grammar, pick a language section and build the project" width="900">
+</p>
+
+<details>
+<summary><strong>Text transcript</strong></summary>
+
+```text
+$ python3 scripts/check_readme.py lint
+[OK] README-as-data grammar passed
+choose C, Python, Rust, JavaScript, Go, Swift, or another section
+read the whole tutorial before starting
+build the project yourself, then extend it
+weekly link-rot sweep keeps the index usable
+```
+
+</details>
+
+**Getting started:** fork the repository, choose a language from the table of contents below, open the tutorial link, and build the project yourself. Extend it after it works. To contribute a tutorial, read [CONTRIBUTING.md](CONTRIBUTING.md) first; `python3 scripts/check_readme.py lint` checks the README-as-data grammar, and upstream pull requests are validated by the `validate-pr.yml` and `link-rot.yml` workflows.
+
+**License:** MIT, Copyright (c) 2021 practical-tutorials. See [LICENSE.md](LICENSE.md).
 
 ## Table of Contents:
 
